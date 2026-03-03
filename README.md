@@ -1,16 +1,16 @@
-## Hi there 👋
+# ⚡ Victor Poiraud | Senior DevSecOps & K8s Architect
 
-<!--
-**hashbulla/hashbulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Helping scale-ups and high-stakes environments build secure, air-gapped, and highly resilient cloud-native infrastructure. 
 
-Here are some ideas to get you started:
+### 🛠️ Core Expertise
+- **Orchestration:** Kubernetes (K3s, OpenShift, Agentless, HCP, Gitops, CI, Infra/Network)
+- **DevSecOps:** Shift-Left Pipelines, Zero Trust, OPA, Trivy, Snyk, k6, Security policies
+- **Automation:** Python (FastAPI/Pydantic), Go (Custom Operators), Terraform
+- **Agentic:** ClaudeCode, OpenClaw, Kagent, RAG, MCP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Freelance Engagements (100% Remote)
+1. **Architecture Sprints (3-4 weeks):** Delivering HLD/LLD, PoCs, and Production Guidelines for critical migrations.
+2. **Platform Engineering Builds (2-12 months):** Integrating with teams to industrialize custom Kubernetes distributions.
+
+📫 **Contact:** Reach out via [LinkedIn](https://www.linkedin.com/in/victor-prd) for consulting inquiries. 
+
