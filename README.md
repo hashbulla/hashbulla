@@ -3,7 +3,7 @@
 Helping scale-ups and high-stakes environments build secure, air-gapped, and highly resilient cloud-native infrastructure. 
 
 ### 🛠️ Core Expertise
-- **Orchestration:** Kubernetes (K3s, OpenShift, Agentless, HCP, Gitops, CI, Infra/Network)
+- **Orchestration:** Kubernetes (K3s, OpenShift, RKE2, Agentless, HCP, Gitops, CI, Infra/Network)
 - **DevSecOps:** Shift-Left Pipelines, Zero Trust, OPA, Trivy, Snyk, k6, Security policies
 - **Automation:** Python (FastAPI/Pydantic), Go (Custom Operators), Terraform
 - **Agentic:** ClaudeCode, OpenClaw, Kagent, RAG, MCP
