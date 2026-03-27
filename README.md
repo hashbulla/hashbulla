@@ -8,7 +8,7 @@ Helping scale-ups and high-stakes environments build secure, air-gapped, and hig
 - **Automation:** Python (FastAPI/Pydantic), Go (Custom Operators), Terraform
 - **Agentic:** ClaudeCode, OpenClaw, Kagent, RAG, MCP
 
-### 💼 Freelance Engagements (100% Remote)
+### 💼 Freelance Engagements
 1. **Architecture Sprints (3-4 weeks):** Delivering HLD/LLD, PoCs, and Production Guidelines for critical migrations.
 2. **Platform Engineering Builds (2-12 months):** Integrating with teams to industrialize custom Kubernetes distributions.
 
